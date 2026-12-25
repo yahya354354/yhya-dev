@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>yhya-dev — IT Developer | Web, Mobile &amp; ERP Systems</title>
+  <meta
+    name="description"
+    content="Portofolio dan CV resmi yhya-dev — IT Developer dengan spesialisasi pengembangan aplikasi Web, Mobile, dan sistem ERP end-to-end untuk efisiensi operasional bisnis."
+  />
+  <meta name="keywords" content="yhya-dev, IT Developer, Web Developer, Mobile Developer, ERP Developer, Software Engineer Indonesia, Portofolio, CV ATS" />
+  <meta name="author" content="Yahya (yhya-dev)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="yhya-dev — IT Developer | Web, Mobile &amp; ERP Systems" />
+  <meta property="og:description" content="Studi kasus aplikasi Web, Mobile, dan ERP end-to-end beserta CV ATS interaktif siap cetak PDF." />
+  <meta property="og:image" content="assets/erp-showcase.jpg" />
+  <meta name="theme-color" content="#0F5C52" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%230F5C52'/%3E%3Cpath d='M8.5 8.5L13.5 14.8V19.5M18.5 8.5L13.5 14.8' stroke='%23FFFFFF' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='19.5' cy='18.5' r='1.9' fill='%23E39A49'/%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Yahya",
+      "alternateName": "yhya-dev",
+      "jobTitle": "IT Developer — Web, Mobile & ERP Systems",
+      "description": "Pengembang perangkat lunak dengan fokus pada arsitektur Web, Mobile, dan sistem ERP terintegrasi.",
+      "knowsAbout": ["Web Development", "Mobile Development", "ERP Systems", "PostgreSQL", "Flutter", "Laravel", "Next.js", "API Integration"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ID"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Lewati ke konten utama</a>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-logo" aria-label="yhya-dev home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect width="28" height="28" rx="6" fill="currentColor" />
+          <path d="M8.5 8.5L13.5 14.8V19.5M18.5 8.5L13.5 14.8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="19.5" cy="18.5" r="1.9" fill="#E39A49" />
+        </svg>
+        <span class="brand-name">yhya-dev</span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="#karya" class="nav-link" data-i18n="nav.work">Karya</a>
+        <a href="#arsitektur" class="nav-link" data-i18n="nav.erp">Arsitektur ERP</a>
+        <a href="#pengalaman" class="nav-link" data-i18n="nav.exp">Pengalaman</a>
+        <a href="#keahlian" class="nav-link" data-i18n="nav.skills">Keahlian</a>
+        <a href="#kontak" class="nav-link" data-i18n="nav.contact">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="ctrl-btn lang-btn"
+          id="lang-toggle"
+          aria-label="Ganti bahasa Indonesia atau English"
+          title="ID / EN"
+        >
+          <span class="lang-opt is-active" data-lang-label="id">ID</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang-label="en">EN</span>
+        </button>
+
+        <button
+          type="button"
+          class="ctrl-btn icon-btn"
+          id="theme-toggle"
+          aria-label="Ganti tema terang atau gelap"
+          title="Tema"
+        >
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-sm btn-primary" id="header-cv-btn" data-i18n="nav.cv">
+          CV / PDF
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#karya" class="drawer-link" data-i18n="nav.work">Karya</a>
+        <a href="#arsitektur" class="drawer-link" data-i18n="nav.erp">Arsitektur ERP</a>
+        <a href="#pengalaman" class="drawer-link" data-i18n="nav.exp">Pengalaman</a>
+        <a href="#keahlian" class="drawer-link" data-i18n="nav.skills">Keahlian</a>
+        <a href="#kontak" class="drawer-link" data-i18n="nav.contact">Kontak</a>
+        <button type="button" class="btn btn-primary drawer-cv-btn" id="drawer-cv-btn" data-i18n="hero.ctaCv">
+          Buka CV ATS / PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow mono" data-i18n="hero.eyebrow">IT Developer · Web · Mobile · ERP Systems</p>
+            <h1 class="hero-title" data-i18n="hero.title">
+              Membangun sistem web, mobile, dan ERP yang rapi dan terukur.
+            </h1>
+            <p class="hero-lead" data-i18n="hero.lead">
+              Saya Yahya (yhya-dev) — engineer perangkat lunak asal Indonesia yang membantu bisnis dan tim produk mengubah proses operasional kompleks menjadi aplikasi yang cepat, andal, dan mudah dipelihara.
+            </p>
+            <div class="hero-actions">
+              <a href="#karya" class="btn btn-primary" id="hero-work-btn" data-i18n="hero.ctaWork">
+                Lihat Studi Kasus
+              </a>
+              <button type="button" class="btn btn-secondary" id="hero-cv-btn" data-i18n="hero.ctaCv">
+                Buka CV ATS / PDF
+              </button>
+            </div>
+          </div>
+
+          <aside class="profile-ledger" aria-label="Ringkasan profil yhya-dev">
+            <div class="ledger-head">
+              <span class="mono ledger-label" data-i18n="ledger.heading">Profil Singkat</span>
+              <span class="mono ledger-id">YH — 2026</span>
+            </div>
+            <dl class="ledger-list">
+              <div class="ledger-row">
+                <dt data-i18n="ledger.nameLabel">Nama</dt>
+                <dd>Yahya <span class="mono muted">(yhya-dev)</span></dd>
+              </div>
+              <div class="ledger-row">
+                <dt data-i18n="ledger.roleLabel">Spesialisasi</dt>
+                <dd data-i18n="ledger.roleVal">Full-Stack Web, Mobile &amp; ERP</dd>
+              </div>
+              <div class="ledger-row">
+                <dt data-i18n="ledger.locLabel">Basis</dt>
+                <dd data-i18n="ledger.locVal">Indonesia · Remote &amp; Hybrid</dd>
+              </div>
+              <div class="ledger-row">
+                <dt data-i18n="ledger.focusLabel">Domain Utama</dt>
+                <dd data-i18n="ledger.focusVal">WMS, Procurement, Finance, HRIS</dd>
+              </div>
+              <div class="ledger-row">
+                <dt data-i18n="ledger.statusLabel">Ketersediaan</dt>
+                <dd class="status-text" data-i18n="ledger.statusVal">Terbuka untuk Proyek &amp; Full-Time</dd>
+              </div>
+            </dl>
+            <div class="ledger-foot">
+              <button type="button" class="text-action" id="copy-email-hero">
+                <span data-i18n="ledger.copyEmail">Salin email</span>
+                <span class="mono">hello@yhya-dev.id</span>
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Scannable Metrics Rail -->
+        <div class="metrics-rail" aria-label="Ringkasan pencapaian">
+          <div class="metric-item">
+            <span class="metric-value">5+ <small data-i18n="metrics.yrsUnit">Thn</small></span>
+            <span class="metric-label" data-i18n="metrics.yrsLabel">Pengalaman pengembangan sistem produksi</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">18+</span>
+            <span class="metric-label" data-i18n="metrics.projLabel">Aplikasi web, mobile &amp; modul ERP dirilis</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">35%</span>
+            <span class="metric-label" data-i18n="metrics.effLabel">Rata-rata efisiensi waktu input operasional</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">99.8%</span>
+            <span class="metric-label" data-i18n="metrics.uptimeLabel">Target keandalan &amp; uptime integrasi API</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Case Studies -->
+    <section class="section" id="karya">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker mono">01 / <span data-i18n="work.kicker">Studi Kasus Terpilih</span></p>
+            <h2 class="section-title" data-i18n="work.title">Karya &amp; Dampak Bisnis</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter kategori proyek" id="project-filters">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all" id="filter-all">
+              <span data-i18n="work.filterAll">Semua</span> <span class="mono count">4</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="erp" id="filter-erp">
+              ERP <span class="mono count">2</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web" id="filter-web">
+              Web <span class="mono count">1</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="mobile" id="filter-mobile">
+              Mobile <span class="mono count">1</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="section-note" data-i18n="work.sampleNote">
+          Catatan: Studi kasus di bawah menampilkan arsitektur representatif dan metrik simulasi portofolio — sesuaikan detail klien &amp; tautan repositori pada <code>script.js</code>.
+        </p>
+
+        <div class="projects-grid" id="projects-grid" aria-live="polite">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive ERP Architecture Explorer -->
+    <section class="section section-alt" id="arsitektur">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker mono">02 / <span data-i18n="erp.kicker">Pendekatan Sistem</span></p>
+            <h2 class="section-title" data-i18n="erp.title">Arsitektur Modul ERP &amp; Integrasi</h2>
+          </div>
+          <p class="section-desc" data-i18n="erp.desc">
+            Pilih modul di bawah untuk melihat bagaimana web, aplikasi mobile lapangan, dan layanan backend saling terhubung secara sinkron dan teraudit.
+          </p>
+        </div>
+
+        <div class="erp-explorer">
+          <div class="erp-tabs" role="tablist" aria-label="Modul ERP" id="erp-tabs">
+            <!-- Rendered by script.js -->
+          </div>
+
+          <div class="erp-panel" id="erp-panel" role="tabpanel" aria-live="polite">
+            <!-- Rendered by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & CV Timeline -->
+    <section class="section" id="pengalaman">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker mono">03 / <span data-i18n="exp.kicker">Riwayat Karier</span></p>
+            <h2 class="section-title" data-i18n="exp.title">Pengalaman &amp; Pendidikan</h2>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="exp-cv-btn" data-i18n="exp.openCv">
+            Pratinjau CV ATS
+          </button>
+        </div>
+
+        <div class="timeline" id="experience-list">
+          <!-- Rendered by script.js -->
+        </div>
+
+        <div class="edu-cert-grid">
+          <div class="info-block">
+            <h3 class="block-label mono" data-i18n="exp.eduHeading">Pendidikan</h3>
+            <div class="edu-item" id="education-list">
+              <!-- Rendered by script.js -->
+            </div>
+          </div>
+          <div class="info-block">
+            <h3 class="block-label mono" data-i18n="exp.certHeading">Sertifikasi &amp; Pelatihan</h3>
+            <ul class="clean-list" id="cert-list">
+              <!-- Rendered by script.js -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills & Methodology -->
+    <section class="section section-alt" id="keahlian">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker mono">04 / <span data-i18n="skills.kicker">Kapabilitas Teknis</span></p>
+            <h2 class="section-title" data-i18n="skills.title">Teknologi &amp; Cara Kerja</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Rendered by script.js -->
+        </div>
+
+        <div class="process-strip" id="process-strip">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="section-kicker mono">05 / <span data-i18n="contact.kicker">Hubungi Saya</span></p>
+            <h2 class="section-title" data-i18n="contact.title">Mari diskusikan proyek atau peluang kolaborasi.</h2>
+            <p class="contact-lead" data-i18n="contact.lead">
+              Tersedia untuk pengembangan sistem web/mobile kustom, implementasi atau kustomisasi ERP, konsultasi arsitektur, serta peran engineering full-time.
+            </p>
+
+            <div class="contact-links">
+              <div class="contact-row">
+                <span class="mono contact-label">Email</span>
+                <div class="contact-val-wrap">
+                  <a href="mailto:hello@yhya-dev.id" class="contact-val" id="contact-email-link">hello@yhya-dev.id</a>
+                  <button type="button" class="mini-copy-btn" id="copy-email-btn" data-i18n="contact.copy">Salin</button>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="mono contact-label">GitHub</span>
+                <a href="https://github.com/yahya354354" target="_blank" rel="noopener noreferrer" class="contact-val">github.com/yahya354354 ↗</a>
+              </div>
+              <div class="contact-row">
+                <span class="mono contact-label">LinkedIn</span>
+                <a href="https://linkedin.com/in/yhya-dev" target="_blank" rel="noopener noreferrer" class="contact-val">linkedin.com/in/yhya-dev ↗</a>
+              </div>
+              <div class="contact-row">
+                <span class="mono contact-label">WhatsApp</span>
+                <a href="https://wa.me/6281200000000" target="_blank" rel="noopener noreferrer" class="contact-val">+62 812-0000-0000 ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="sender-name" data-i18n="form.nameLabel">Nama Lengkap</label>
+                <input type="text" id="sender-name" name="name" required autocomplete="name" placeholder="Contoh: Budi Santoso" />
+              </div>
+              <div class="field">
+                <label for="sender-email" data-i18n="form.emailLabel">Email</label>
+                <input type="email" id="sender-email" name="email" required autocomplete="email" placeholder="nama@perusahaan.com" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inquiry-type" data-i18n="form.typeLabel">Jenis Kebutuhan</label>
+              <select id="inquiry-type" name="type">
+                <option value="Custom ERP / Integrasi" data-i18n="form.optErp">Custom ERP &amp; Integrasi Modul</option>
+                <option value="Aplikasi Web" data-i18n="form.optWeb">Aplikasi Web / Portal B2B</option>
+                <option value="Aplikasi Mobile" data-i18n="form.optMobile">Aplikasi Mobile (Android / iOS)</option>
+                <option value="Full-Time / Kontrak" data-i18n="form.optRole">Peluang Full-Time / Kontrak</option>
+                <option value="Audit & Konsultasi" data-i18n="form.optConsult">Audit Teknis &amp; Konsultasi</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="sender-message" data-i18n="form.msgLabel">Ringkasan Kebutuhan</label>
+              <textarea id="sender-message" name="message" rows="4" required placeholder="Ceritakan singkat konteks proyek, target waktu, atau peran yang ditawarkan..."></textarea>
+            </div>
+
+            <div class="form-error" id="form-error" role="alert" hidden></div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="submit-inquiry-btn" data-i18n="form.submit">
+                Siapkan Draft Email
+              </button>
+              <button type="button" class="btn btn-secondary" id="copy-brief-btn" data-i18n="form.copyBrief">
+                Salin Pesan
+              </button>
+            </div>
+            <p class="form-hint" id="form-hint" data-i18n="form.hint">
+              Tidak ada data yang dikirim ke server luar; tombol akan menyiapkan draft email atau menyalin pesan secara lokal.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-name">yhya-dev</span>
+        <span class="footer-copy">© 2026 Yahya · Web, Mobile &amp; ERP Engineering</span>
+      </div>
+      <div class="footer-right">
+        <button type="button" class="footer-link-btn" id="footer-cv-btn" data-i18n="nav.cv">CV / PDF</button>
+        <a href="#top" class="footer-link" data-i18n="footer.top">Kembali ke atas ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="mono modal-kicker" id="project-modal-kicker">01 · ERP</span>
+          <h3 class="modal-title" id="project-modal-title">Judul Proyek</h3>
+        </div>
+        <button type="button" class="icon-close-btn" id="close-project-modal" aria-label="Tutup studi kasus">✕</button>
+      </div>
+      <div class="modal-body" id="project-modal-body">
+        <!-- Rendered by script.js -->
+      </div>
+      <div class="modal-footer">
+        <div class="modal-nav-group">
+          <button type="button" class="btn btn-secondary btn-sm" id="prev-project-btn">← <span data-i18n="modal.prev">Sebelumnya</span></button>
+          <button type="button" class="btn btn-secondary btn-sm" id="next-project-btn"><span data-i18n="modal.next">Berikutnya</span> →</button>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="discuss-project-btn" data-i18n="modal.discuss">Diskusikan Proyek Serupa</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ATS CV Preview Modal (Also Print Source) -->
+  <div class="modal-backdrop" id="cv-modal" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title" hidden>
+    <div class="modal-dialog modal-cv">
+      <div class="modal-header no-print">
+        <div>
+          <span class="mono modal-kicker" data-i18n="cv.kicker">Format ATS-Friendly · A4</span>
+          <h3 class="modal-title" id="cv-modal-title" data-i18n="cv.title">Pratinjau CV — yhya-dev</h3>
+        </div>
+        <div class="cv-modal-actions">
+          <button type="button" class="btn btn-secondary btn-sm" id="copy-cv-text-btn" data-i18n="cv.copyText">Salin Teks ATS</button>
+          <button type="button" class="btn btn-primary btn-sm" id="print-cv-btn" data-i18n="cv.printPdf">Cetak / Simpan PDF</button>
+          <button type="button" class="icon-close-btn" id="close-cv-modal" aria-label="Tutup pratinjau CV">✕</button>
+        </div>
+      </div>
+      <div class="modal-body cv-modal-body">
+        <article class="ats-sheet" id="ats-sheet" aria-label="Curriculum Vitae ATS">
+          <!-- Rendered by script.js -->
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
